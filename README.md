@@ -10,8 +10,9 @@ I turn messy business problems into AI products that people can trust: clear req
 
 | Project | The problem | What it shows |
 |---|---|---|
+| **[ticket-triage-copilot](https://github.com/akhil-itpro/ticket-triage-copilot)** | Support teams want AI drafts, but not AI mistakes on security, refunds or personal data | Claude structured outputs, PII redaction, rules-after-the-model, prompt-injection containment, evals gating CI, customer deployment runbook |
 | **[claude-code-pc-ops](https://github.com/akhil-itpro/claude-code-pc-ops)** | Get specialist-level system tuning from an AI agent without handing it the keys | Agent guardrails, human-approval gates, audit trail, rollback, honest failure analysis |
-| **[tvacha-skin-studio](https://github.com/akhil-itpro/tvacha-skin-studio)** | Skincare advice from a photo is uncertain, and people overspend | AI that says when it isn't sure: per-concern confidence, deterministic product rules, consent and data deletion, business case |
+| **[tvacha-skin-studio](https://github.com/akhil-itpro/tvacha-skin-studio)** | Skincare advice from a photo is uncertain, and people overspend | AI that says when it isn't sure: per-concern confidence, deterministic product rules, 4,320-scenario policy evals in CI, business case |
 | **[empire-os](https://github.com/akhil-itpro/empire-os)** | Students set big goals and drop them within weeks | Explainable recommendations, B2B "College HQ" with consent boundaries, case study and reviewer tour |
 | **[neon-warpath](https://github.com/akhil-itpro/neon-warpath)** | Can I ship a complete, polished product end to end? | 12-stage browser game: scope control, game design, TypeScript + Phaser |
 
