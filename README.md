@@ -10,6 +10,7 @@ I turn messy business problems into AI products that people can trust: clear req
 
 | Project | The problem | What it shows |
 |---|---|---|
+| **[Agent Release Gate](https://github.com/akhil-itpro/agent-release-gate)** · [Live demo](https://akhil-itpro.github.io/agent-release-gate/demo/) | Can a cheaper refund agent ship when one retry issues a second refund? | Paired regression evaluation on 32 synthetic cases, ledger grading, optional OpenAI and Claude captures, CI and a sensitivity model for support operations |
 | **[ticket-triage-copilot](https://github.com/akhil-itpro/ticket-triage-copilot)** | Support teams want AI drafts, but not AI mistakes on security, refunds or personal data | Claude structured outputs, PII redaction, rules-after-the-model, prompt-injection containment, evals gating CI, customer deployment runbook |
 | **[claude-code-pc-ops](https://github.com/akhil-itpro/claude-code-pc-ops)** | Get specialist-level system tuning from an AI agent without handing it the keys | Agent guardrails, human-approval gates, audit trail, rollback, honest failure analysis |
 | **[tvacha-skin-studio](https://github.com/akhil-itpro/tvacha-skin-studio)** | Skincare advice from a photo is uncertain, and people overspend | AI that says when it isn't sure: per-concern confidence, deterministic product rules, 4,320-scenario policy evals in CI, business case |
